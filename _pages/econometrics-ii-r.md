@@ -1,12 +1,9 @@
 ---
+permalink: /econometrics-ii-r/
 title: "Econometrics II: R notebooks"
-collection: teaching
-type: "Master course (materials)"
-permalink: /teaching/econometrics-ii-r
-venue: "Universidad de Alicante"
-date: 2026-11-25
-location: "Alicante, Spain"
+sitemap: false
 ---
+
 
 R notebooks that accompany [Henry Redondo's Econometrics II slides](https://henryredondo.github.io/teaching/econometrics-ii/), one per unit, with the same analyses as the slides.
 
